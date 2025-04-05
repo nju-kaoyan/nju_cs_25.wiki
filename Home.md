@@ -5,4 +5,4 @@
 4. 相信有人注意到25的格式直接照抄的24（没错，我懒了）
 # 经验贴目录
 1. [六年时光追梦NJU](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU)
-2. [科班一战六个月上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
+2. [科班六个月一战386上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
