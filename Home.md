@@ -4,4 +4,4 @@
 3. 欢迎大家猛戳 新城 (QQ:599155198) 提供经验贴，帮助往后的考研学子
 4. 相信有人注意到25的格式直接照抄的24（没错，我懒了）
 # 经验贴目录
-1. 六年时光追梦NJU[https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU]
+1. [六年时光追梦NJU](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU)
