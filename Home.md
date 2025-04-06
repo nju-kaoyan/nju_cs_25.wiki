@@ -7,3 +7,4 @@
 - [六年时光追梦NJU](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU)
 - [科班六个月一战386上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
 - [科班一战极限上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E4%B8%80%E6%88%98%E6%9E%81%E9%99%90%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
+- [一些关于初试拉跨复试小逆袭的经验总结](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E4%BA%9B%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E6%8B%89%E8%B7%A8%E5%A4%8D%E8%AF%95%E5%B0%8F%E9%80%86%E8%A2%AD%E7%9A%84%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93)
