@@ -5,15 +5,15 @@
 4. 相信有人注意到25的格式直接照抄的24（没错，我懒了）
 # 经验贴目录(目录顺序为上传顺序，无关紧要）
 1. [六年时光追梦NJU](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU)
-- [科班六个月一战386上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
-- [科班一战极限上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E4%B8%80%E6%88%98%E6%9E%81%E9%99%90%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
-- [一些关于初试拉跨复试小逆袭的经验总结](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E4%BA%9B%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E6%8B%89%E8%B7%A8%E5%A4%8D%E8%AF%95%E5%B0%8F%E9%80%86%E8%A2%AD%E7%9A%84%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93)
-- [他用了七年，站到了比白月光更高的高度](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E9%A2%98%E7%9B%AE%E6%9A%82%E5%AE%9A)
-- [九月备考科班上岸经历](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B9%9D%E6%9C%88%E5%A4%87%E8%80%83%E7%A7%91%E7%8F%AD%E4%B8%8A%E5%B2%B8%E7%BB%8F%E5%8E%86)
-- [Cs学硕初试401一战上岸经验贴（学硕第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/Cs%E5%AD%A6%E7%A1%95%E5%88%9D%E8%AF%95401%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E8%B4%B4)
-- [二战上岸经验杂谈](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%BA%8C%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E6%9D%82%E8%B0%88)
-- [回忆录：三战上岸南大带给我的感悟](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%9B%9E%E5%BF%86%E5%BD%95%EF%BC%9A%E4%B8%89%E6%88%98%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7%E5%B8%A6%E7%BB%99%E6%88%91%E7%9A%84%E6%84%9F%E6%82%9F)
-- [一战上岸计专-经验分享  （计专第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93%E2%80%90%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB)
+2. [科班六个月一战386上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
+3. [科班一战极限上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E4%B8%80%E6%88%98%E6%9E%81%E9%99%90%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
+4. [一些关于初试拉跨复试小逆袭的经验总结](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E4%BA%9B%E5%85%B3%E4%BA%8E%E5%88%9D%E8%AF%95%E6%8B%89%E8%B7%A8%E5%A4%8D%E8%AF%95%E5%B0%8F%E9%80%86%E8%A2%AD%E7%9A%84%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93)
+5. [他用了七年，站到了比白月光更高的高度](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E9%A2%98%E7%9B%AE%E6%9A%82%E5%AE%9A)
+6. [九月备考科班上岸经历](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B9%9D%E6%9C%88%E5%A4%87%E8%80%83%E7%A7%91%E7%8F%AD%E4%B8%8A%E5%B2%B8%E7%BB%8F%E5%8E%86)
+7. [Cs学硕初试401一战上岸经验贴（学硕第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/Cs%E5%AD%A6%E7%A1%95%E5%88%9D%E8%AF%95401%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E8%B4%B4)
+8. [二战上岸经验杂谈](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%BA%8C%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E6%9D%82%E8%B0%88)
+9. [回忆录：三战上岸南大带给我的感悟](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%9B%9E%E5%BF%86%E5%BD%95%EF%BC%9A%E4%B8%89%E6%88%98%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7%E5%B8%A6%E7%BB%99%E6%88%91%E7%9A%84%E6%84%9F%E6%82%9F)
+10. [一战上岸计专-经验分享  （计专第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93%E2%80%90%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB)
 
 
 
