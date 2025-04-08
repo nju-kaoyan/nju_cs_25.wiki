@@ -3,7 +3,7 @@
 2. 访问往年相关资料，请点击[nju_csai_kaoyan](https://github.com/nju-kaoyan/nju_csai_kaoyan)项目
 3. 欢迎大家猛戳 新城 (QQ:599155198) 提供经验贴，帮助往后的考研学子
 4. 相信有人注意到25的格式直接照抄的24（没错，我懒了）
-# 经验贴目录(目录顺序为上传顺序，无关紧要）
+# 经验贴目录(目录顺序为上传顺序，无关紧要,目录标题与正文标题不一致的地方是新城添加)
 1. [六年时光追梦NJU](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%85%AD%E5%B9%B4%E6%97%B6%E5%85%89%E8%BF%BD%E6%A2%A6NJU)
 2. [科班六个月一战386上岸计学](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E5%85%AD%E4%B8%AA%E6%9C%88%E4%B8%80%E6%88%98386%E4%B8%8A%E5%B2%B8%E8%AE%A1%E5%AD%A6)
 3. [科班一战极限上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E7%A7%91%E7%8F%AD%E4%B8%80%E6%88%98%E6%9E%81%E9%99%90%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
