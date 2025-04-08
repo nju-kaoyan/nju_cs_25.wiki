@@ -12,6 +12,7 @@
 - [九月备考科班上岸经历](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B9%9D%E6%9C%88%E5%A4%87%E8%80%83%E7%A7%91%E7%8F%AD%E4%B8%8A%E5%B2%B8%E7%BB%8F%E5%8E%86)
 - [Cs学硕初试401一战上岸经验贴（学硕第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/Cs%E5%AD%A6%E7%A1%95%E5%88%9D%E8%AF%95401%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E8%B4%B4)
 - [二战上岸经验杂谈](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%BA%8C%E6%88%98%E4%B8%8A%E5%B2%B8%E7%BB%8F%E9%AA%8C%E6%9D%82%E8%B0%88)
+- [回忆录：三战上岸南大带给我的感悟](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%9B%9E%E5%BF%86%E5%BD%95%EF%BC%9A%E4%B8%89%E6%88%98%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7%E5%B8%A6%E7%BB%99%E6%88%91%E7%9A%84%E6%84%9F%E6%82%9F)
 
 
 
