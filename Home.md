@@ -15,7 +15,7 @@
 9. [回忆录：三战上岸南大带给我的感悟](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%9B%9E%E5%BF%86%E5%BD%95%EF%BC%9A%E4%B8%89%E6%88%98%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7%E5%B8%A6%E7%BB%99%E6%88%91%E7%9A%84%E6%84%9F%E6%82%9F)
 10. [一战上岸计专-经验分享  （计专第一）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93%E2%80%90%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB)
 11. [跨专业上岸南大记录（励志版）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E8%B7%A8%E4%B8%93%E4%B8%9A%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7%E8%AE%B0%E5%BD%95)
-12. [★★★ 初试375经验贴 & 复试掉了24名教训贴 ★★★ （史上最高质量的经验贴，感谢L哥）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%88%9D%E8%AF%95375%E7%BB%8F%E9%AA%8C%E8%B4%B4-&-%E5%A4%8D%E8%AF%95%E6%8E%89%E4%BA%8624%E5%90%8D%E6%95%99%E8%AE%AD%E8%B4%B4)
+12. [★★★ 初试375经验贴 & 复试掉了24名教训贴 ★★★ （史上最高质量的经验贴，感谢L哥）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E2%98%85%E2%98%85%E2%98%85-%E5%88%9D%E8%AF%95375%E7%BB%8F%E9%AA%8C%E8%B4%B4-&-%E5%A4%8D%E8%AF%95%E6%8E%89%E4%BA%8624%E5%90%8D%E6%95%99%E8%AE%AD%E8%B4%B4-%E2%98%85%E2%98%85%E2%98%85)
 
 
 
