@@ -18,6 +18,7 @@
 12. [★★★ 初试375经验贴 & 复试掉了24名教训贴 ★★★ （史上最高质量的经验贴，感谢依依）](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E2%98%85%E2%98%85%E2%98%85-%E5%88%9D%E8%AF%95375%E7%BB%8F%E9%AA%8C%E8%B4%B4-&-%E5%A4%8D%E8%AF%95%E6%8E%89%E4%BA%8624%E5%90%8D%E6%95%99%E8%AE%AD%E8%B4%B4-%E2%98%85%E2%98%85%E2%98%85)
 13. [391一战上岸计专经验贴](https://github.com/nju-kaoyan/nju_cs_25/wiki/391%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93%E7%BB%8F%E9%AA%8C%E8%B4%B4)
 14. [四个月上岸南大计算机，放弃保研，面试第一(该链接转b站)](https://www.bilibili.com/video/BV114Gbz6EyF/?spm_id_from=333.1387.homepage.video_card.click&vd_source=53fbdc5efa6b36e7aab159c13124a336)
+15. [双非一战压线上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%8F%8C%E9%9D%9E%E4%B8%80%E6%88%98%E5%8E%8B%E7%BA%BF%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
 
 
 
