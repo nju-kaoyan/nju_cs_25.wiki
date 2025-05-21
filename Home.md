@@ -19,6 +19,9 @@
 13. [391一战上岸计专经验贴](https://github.com/nju-kaoyan/nju_cs_25/wiki/391%E4%B8%80%E6%88%98%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93%E7%BB%8F%E9%AA%8C%E8%B4%B4)
 14. [四个月上岸南大计算机，放弃保研，面试第一(该链接转b站)](https://www.bilibili.com/video/BV114Gbz6EyF/?spm_id_from=333.1387.homepage.video_card.click&vd_source=53fbdc5efa6b36e7aab159c13124a336)
 15. [双非一战压线上岸计专](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%8F%8C%E9%9D%9E%E4%B8%80%E6%88%98%E5%8E%8B%E7%BA%BF%E4%B8%8A%E5%B2%B8%E8%AE%A1%E4%B8%93)
+16. [双非跨考二战上岸NJUCS(三个月极限备考版)](https://github.com/nju-kaoyan/nju_cs_25/wiki/%E5%8F%8C%E9%9D%9E%E8%B7%A8%E8%80%83%E4%BA%8C%E6%88%98%E4%B8%8A%E5%B2%B8NJUCS%EF%BC%88%E4%B8%89%E4%B8%AA%E6%9C%88%E6%9E%81%E9%99%90%E5%A4%87%E8%80%83%E7%89%88%EF%BC%89)
+
+
 
 
 
